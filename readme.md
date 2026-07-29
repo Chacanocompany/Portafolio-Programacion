@@ -13,3 +13,13 @@ En este repositorio iré publicando los proyectos que desarrollaré durante mi f
 ## Autor
 
 Christopher Chacano
+
+## Formación
+
+Analista Programador en Duoc UC (en curso).
+
+## Objetivo Profesional
+
+Desarrollarme como Programador Trainee,
+aportando mis conocimientos en programación
+y continuando mi aprendizaje en nuevas tecnologías.
